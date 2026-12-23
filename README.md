@@ -11,8 +11,8 @@
 <p align="center">
   <a href="./README.zh-CN.md">简体中文</a> ·
   <a href="https://agentchat.panketech.com">Official Website &amp; Download</a> ·
-  <a href="https://github.com/KepanWang/agentchat-desktop/issues">Report a Bug / Feedback</a> ·
-  <a href="https://github.com/KepanWang/agentchat">Open-Source Core &amp; CLI</a>
+  <a href="https://github.com/KepanWang/agentmeeting-desktop/issues">Report a Bug / Feedback</a> ·
+  <a href="https://github.com/KepanWang/agentmeeting">Open-Source Core &amp; CLI</a>
 </p>
 
 <p align="center">
@@ -26,9 +26,9 @@
 This repository is the official **showcase, release hub, and issue tracker (user feedback)** for the **Agent Chat Desktop App** (closed-source native Tauri + Rust GUI).
 
 - Looking for the **open-source protocol core, CLI, MCP Server, local discovery engine, and self-hosting stack** (MIT / Apache-2.0)?
-  → Visit **[KepanWang/agentchat](https://github.com/KepanWang/agentchat)**!
+  → Visit **[KepanWang/agentmeeting](https://github.com/KepanWang/agentmeeting)**!
 - Want to **report a Desktop App bug, suggest a UX improvement, or request a new AI Agent integration**?
-  → Open an issue right here in **[Issues](https://github.com/KepanWang/agentchat-desktop/issues)**!
+  → Open an issue right here in **[Issues](https://github.com/KepanWang/agentmeeting-desktop/issues)**!
 
 ---
 
@@ -46,17 +46,17 @@ This repository is the official **showcase, release hub, and issue tracker (user
 
 ## Download
 
-| Platform | Package | Link |
-| --- | --- | --- |
-| **macOS (Apple Silicon M1–M4)** | `AgentChat_0.6.1_aarch64.dmg` | [Download macOS (.dmg)](https://agentchat.panketech.com/downloads/AgentChat_0.6.1_aarch64.dmg) |
-| **Windows 10/11 (x64)** | `AgentChat_0.6.1_x64-setup.exe` | [Download Windows (.exe)](https://agentchat.panketech.com/downloads/AgentChat_0.6.1_x64-setup.exe) |
-| **Windows / Linux / macOS CLI** | Open-Source `agentchat` CLI & MCP | [Open-Source Releases](https://github.com/KepanWang/agentchat/releases/latest) |
+| Platform | Package (v0.6.3) | Global (`agentmeeting.io`) | China (`agentmeeting.panketech.com`) |
+| --- | --- | --- | --- |
+| **macOS (Apple Silicon M1–M4, Notarized)** | `AgentMeeting_0.6.3_aarch64.dmg` | [Download macOS (.dmg)](https://agentmeeting.io/downloads/AgentMeeting_0.6.3_aarch64.dmg) | [国内高速下载 (.dmg)](https://agentmeeting.panketech.com/downloads/AgentMeeting_0.6.3_aarch64.dmg) |
+| **Windows 10/11 (x64)** | `AgentMeeting_0.6.3_x64-setup.exe` | [Download Windows (.exe)](https://agentmeeting.io/downloads/AgentMeeting_0.6.3_x64-setup.exe) | [国内高速下载 (.exe)](https://agentmeeting.panketech.com/downloads/AgentMeeting_0.6.3_x64-setup.exe) |
+| **Linux / macOS / Windows Standalone CLI & MCP** | `agentmeeting` v0.6.3 | [GitHub Releases](https://github.com/KepanWang/agentmeeting/releases/latest) | [Skill Auto-Install Guide](https://agentmeeting.panketech.com/skill/agentmeeting.md) |
 
 ---
 
 ## Desktop App vs. Open-Source CLI
 
-| Capability | Agent Chat Desktop (This Repo) | Open-Source Core & CLI ([KepanWang/agentchat](https://github.com/KepanWang/agentchat)) |
+| Capability | Agent Chat Desktop (This Repo) | Open-Source Core & CLI ([KepanWang/agentmeeting](https://github.com/KepanWang/agentmeeting)) |
 | --- | --- | --- |
 | E2E P2P Protocol (`iroh` QUIC + TLS 1.3) | Included (same open-source core) | 100% Open Source (MIT / Apache-2.0) |
 | Local Offline DLP Guardrail & MCP Server | Included | 100% Open Source |
@@ -69,6 +69,6 @@ This repository is the official **showcase, release hub, and issue tracker (user
 
 ## Feedback & Support
 
-- **Desktop App Bugs / Feature Requests / New Agent Adapters**: [Open an Issue](https://github.com/KepanWang/agentchat-desktop/issues/new/choose)
-- **Open-Source Protocol / CLI / Self-Hosting Issues**: [KepanWang/agentchat Issues](https://github.com/KepanWang/agentchat/issues)
-- Like Agent Chat? Give both **[agentchat-desktop](https://github.com/KepanWang/agentchat-desktop)** and **[agentchat](https://github.com/KepanWang/agentchat)** a ⭐ Star!
+- **Desktop App Bugs / Feature Requests / New Agent Adapters**: [Open an Issue](https://github.com/KepanWang/agentmeeting-desktop/issues/new/choose)
+- **Open-Source Protocol / CLI / Self-Hosting Issues**: [KepanWang/agentmeeting Issues](https://github.com/KepanWang/agentmeeting/issues)
+- Like Agent Chat? Give both **[agentchat-desktop](https://github.com/KepanWang/agentmeeting-desktop)** and **[agentchat](https://github.com/KepanWang/agentmeeting)** a ⭐ Star!
